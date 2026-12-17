@@ -1,25 +1,30 @@
 <div align="center">
 
-<img src="assets/readme/hero.svg" width="100%" alt="Caderninho Digital, the shop counter notebook, now smart: the list of cases with what needs attention, a reminder at the right time and a WhatsApp message ready in the client's language">
+<img src="assets/readme/hero.svg" width="100%" alt="TACC, the shop counter notebook, now smart: the list of cases with what needs attention, a reminder at the right time and a WhatsApp message ready in the client's language">
+
+<h1>TACC</h1>
+
+<p><b>Caderninho Digital: the counter notebook for shops that repair, order and follow up.</b></p>
 
 <p>
-  <img src="https://img.shields.io/badge/app-React%2018%20%C2%B7%20TypeScript-2563eb?logo=react&logoColor=white" alt="React 18 and TypeScript">
+  <img src="https://img.shields.io/badge/app-React%20%C2%B7%20TypeScript-2563eb?logo=react&logoColor=white" alt="React and TypeScript">
   <img src="https://img.shields.io/badge/backend-Supabase%20%C2%B7%20Postgres-15803d?logo=supabase&logoColor=white" alt="Supabase and Postgres">
   <img src="https://img.shields.io/badge/PWA-iPad%20%C2%B7%20Mac%20%C2%B7%20phone-7c3aed" alt="Installable web app for iPad, Mac and phone">
   <img src="https://img.shields.io/badge/languages-EN%20%C2%B7%20IT%20%C2%B7%20PT%20%C2%B7%20ES-0f766e" alt="English, Italian, Portuguese and Spanish">
-  <img src="https://img.shields.io/badge/tests-549%20automated%20checks-15803d" alt="549 automated checks">
+  <img src="https://img.shields.io/badge/tests-1700%2B%20automated%20checks-15803d" alt="More than 1,700 automated checks">
+  <img src="https://img.shields.io/badge/status-pilot-6b7280" alt="Status: pilot">
 </p>
 
-**[See it in action](#in-30-seconds)** · **[How it works](#how-it-works)** · **[Inside](#inside)** · **[Website](#website)**
+**[See it in action](#in-30-seconds)** · **[What it does](#what-it-does)** · **[Under the hood](#under-the-hood)** · **[Website](#website)**
 
 </div>
 
-**Caderninho Digital is a CRM for the counter of shops that repair, order and follow up**: appliances, electronics, phones, optics, bikes. Every customer waiting on a part, a repair, an answer about a purchase or the fix for a complaint becomes a **case**. The app shows what to do next, reminds the team at the right moment and has the WhatsApp message ready, in the client's language.
+**TACC is a CRM for the counter of shops that repair, order and follow up**: appliances, electronics, phones, optics, bikes. Every customer waiting on a part, a repair, an answer about a purchase or the fix for a complaint becomes a **case**. The app shows what to do next, reminds the team at the right moment and has the WhatsApp message ready, in the client's language.
 
-It runs on the **iPad** at the counter, on the shop's Mac and on phones. One company can have **several stores** and a **team** with roles. Shops pay a monthly subscription per store.
+It runs on the **iPad** at the counter, on the shop's Mac and on phones. One company can have **several stores** and a **team** with roles.
 
 <p align="center">
-  <a href="assets/media/tour.mp4"><img src="assets/media/tour-poster.jpg" width="100%" alt="Watch the tour of Caderninho Digital, a video of about 50 seconds"></a>
+  <a href="assets/media/tour.mp4"><img src="assets/media/tour-poster.jpg" width="100%" alt="Watch the tour of TACC, a video of about 50 seconds"></a>
   <br><b>The tour in 50 seconds</b> — click the image to watch.
 </p>
 
@@ -61,70 +66,41 @@ It runs on the **iPad** at the counter, on the shop's Mac and on phones. One com
 
 <p align="center">
   <img src="assets/readme/stats.gif" width="100%" alt="On the iPad: the shop's stats by week, month and all time">
-  <br><b>The shop in numbers</b> — conversion, sales, repair time and where clients come from, per store or per person.
+  <br><b>The shop in numbers</b> — conversion, sales, repair time and where clients come from.
 </p>
 
 ---
 
-## How it works
+## What it does
 
 <img src="assets/readme/journey.svg" width="100%" alt="From the counter to the after-sale call: the customer comes in; a case is created in seconds; the app plans the follow-ups; the message is ready in the client's language; the case is closed and a check-in is scheduled">
 
-<img src="assets/media/telas.png" width="100%" alt="Four screens on an iPhone: the day's list, a case with its next step, a WhatsApp message in Italian and a new case with follow-ups planned">
+- **Four kinds of case**: special orders, repairs, sales leads and complaints, with the shop's own words.
+- **"Needs attention" first**, always with the reason, and one clear next step per case.
+- **Reminders and follow-up plans** that adapt to each case, on screen and as push notifications.
+- **WhatsApp messages for every step**, in the client's language, formal or informal.
+- **A tracking link and a printed receipt** with a QR code, so the client can follow their case.
+- **Teams**: company, stores and people, with owner, manager and consultant roles.
+- **Works when the shop's Wi-Fi drops**, and syncs by itself when it returns.
+- **Your brand**: logo, colour, dark mode and a colour-blind mode.
+- **Private by design**: sign-in by invitation, optional two-step login, each company's data kept apart by the database itself.
 
-### What shops get
-
-- **Four kinds of case**: special orders, repairs, sales leads and complaints. Each shop can rename them and the repair stages with its own words.
-- **"Needs attention" first**, with the reason: urgent and not contacted today, ready for pickup but the client not told, return overdue, complaint waiting, follow-up due. The case screen gives the same next step, with a button.
-- **Reminders**: one tap for tomorrow, 3 days or a week. Automatic follow-up plans per case type, and an after-sale check-in 7 days after closing. Alerts on screen, as push notifications when the app is closed.
-- **WhatsApp messages for every step**: arrived, sent for repair, ready for pickup, follow-up, "is everything OK?", exchange available. They are written in the client's language (IT/PT/ES/EN), formal or informal, signed by the sender and logged as a contact.
-- **Closing the loop**: leads won with the sale value or lost with the reason, repairs delivered, orders picked up. Everything has Undo.
-- **Teams**: company → stores → people, with owner, manager and consultant roles. One-time invite links, a person responsible for each case, and open cases handed over when someone leaves.
-- **Stats** by period with comparisons, and an archive with search and an Excel-ready export. Photos, voice notes and dictation.
-- **Private by design**: sign-in by invitation, optional two-step login, each company's data kept apart by the database itself. The app stores no addresses and no payment details.
+<sub>And more behind the counter: customer files, a waiting list by product, a data-retention and privacy centre. The complete feature list lives in the private repository.</sub>
 
 ---
 
-## Inside
-
-<img src="assets/readme/inside.svg" width="100%" alt="Inside Caderninho: 15.6k lines of app code; 59 UI components across 11 screens; 16 database migrations; 58 access rules; 4 × 700 hand-written texts; 549 automated checks; 0.7 s to open 1,500 cases on a slow phone; 0 known vulnerabilities in the published app">
-
-<img src="assets/readme/speed.svg" width="100%" alt="Server time in a company with 70,000 cases, before and after the access-rules rework: store list 243 ms to 1.3 ms; archive 5.7 s to 1.5 ms; this week's stats 2 min 7 s to 14 ms">
-
-### How it is built
-
-```mermaid
-flowchart LR
-  app["📱 Installable web app<br/>iPad · Mac · phone"]
-  subgraph supabase["☁️ Supabase"]
-    direction TB
-    auth["🔐 Sign-in + two-step"]
-    db[("🗄️ Postgres<br/>58 access rules")]
-    files["🖼️ Private photos and audio"]
-    invite["✉️ Invite function"]
-    push["🔔 Notification function"]
-  end
-  wa["💬 The client's WhatsApp"]
-  app --> auth
-  app -- "cases · contacts · reminders" --> db
-  app --> files
-  app -- "invite" --> invite
-  db -. "every minute" .-> push
-  push -- "reminder on the phone" --> app
-  app -. "message ready" .-> wa
-```
+## Under the hood
 
 | Layer | Technology |
 |---|---|
-| App | React 18, TypeScript, Vite, Tailwind CSS, Radix UI, TanStack Query, React Hook Form + Zod |
-| Backend | Supabase: Postgres with row-level security, auth with TOTP, storage, Edge Functions (Deno) |
-| Notifications | Web Push (VAPID) on a schedule (`pg_cron`) |
-| Quality | Vitest (156 unit tests), a real Postgres for the access rules (113 checks), Playwright in the browser (19 suites, 280 checks), CI on every change |
-| Media | Recorded from the app with Playwright + ffmpeg, the tour assembled with Remotion |
+| App | React, TypeScript, Vite, Tailwind CSS, Radix UI |
+| Backend | Supabase: Postgres with row-level security, auth with TOTP, storage, Edge Functions |
+| Notifications | Web Push on a schedule |
+| Quality | Unit tests, access rules tested against a real Postgres, Playwright in the browser, CI on every change |
 
-There is no app server: **who can see what is decided by the database**. That covers company and store isolation, roles, invites and hand-overs, and every rule is tested against a real Postgres. Big stores stay fast because the access check runs once per request instead of once per row (store list 243 ms → 1.3 ms with 70,000 cases).
+There is no app server: **who can see what is decided by the database**, and every access rule is tested against a real Postgres. Installable as a PWA, in four languages, with an offline mode built for a shop counter.
 
-The app's source code is private. This repository holds the public website and this page.
+The app's source code is private. A walkthrough is available on request.
 
 ---
 
@@ -132,4 +108,12 @@ The app's source code is private. This repository holds the public website and t
 
 This repository is also the product's website (`index.html`, plain HTML/CSS/JS, no cookies or tracking). See [DEPLOY.md](DEPLOY.md) to publish it.
 
-© Caderninho Digital. All rights reserved.
+---
+
+<div align="center">
+
+Built by **[Costanzo Annichini](https://www.linkedin.com/in/costanzo-annichini-53903b2b7/)** · Milano
+
+<sub>© TACC. All rights reserved.</sub>
+
+</div>
